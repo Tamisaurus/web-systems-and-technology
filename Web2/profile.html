@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Me</title>
+</head>
+<body>
+  <header>
+    <h1>Dorio, Raphael</h1>
+    <nav aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About me</h2>
+      <hr>
+      <p>
+        Hello, am Raph おはよう、 I am a web developer. In my free time, I enjoy playing guitar, singing, and exploring new technologies.
+      </p>
+      <img src="FamPic.jpg" alt="Me and my family at a private seminar" width="300">
+
+      <h2>Hobbies:</h2>
+      <ul>
+        <li>Building websites</li>
+        <li>Playing guitar</li>
+        <li>Reading technical articles</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact me</h2>
+      <form action="#" method="post">
+        <div>
+          <label for="name">Full name</label>
+          <input id="name" name="name" type="text" required>
+        </div>
+
+        <div>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required>
+        </div>
+
+        <fieldset>
+          <legend>Preferred contact</legend>
+          <label for="contact-email">
+            <input id="contact-email" type="radio" name="contact_method" value="email" checked>
+            Email
+          </label>
+          <label for="contact-phone">
+            <input id="contact-phone" type="radio" name="contact_method" value="phone">
+            Phone
+          </label>
+        </fieldset>
+
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Dorio, Raphael</p>
+  </footer>
+</body>
+</html> 
