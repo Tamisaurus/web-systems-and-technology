@@ -4,13 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>About Me</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header>
     <h1>Dorio, Raphael</h1>
     <nav aria-label="Primary">
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
+      <button><a href="#about">About</a></button>
+      <button><a href="#contact">Contact</a></button>
     </nav>
   </header>
 
@@ -21,7 +22,9 @@
       <p>
         Hello, am Raph おはよう、 I am a web developer. In my free time, I enjoy playing guitar, singing, and exploring new technologies.
       </p>
-      <img src="FamPic.jpg" alt="Me and my family at a private seminar" width="300">
+      <div class="pic-box">
+        <img src="FamPic.jpg" alt="Me and my family at a private seminar" width="300">
+      </div>
 
       <h2>Hobbies:</h2>
       <ul>
@@ -46,11 +49,11 @@
 
         <fieldset>
           <legend>Preferred contact</legend>
-          <label for="contact-email">
+          <label for="contact-email" class="radio-row">
             <input id="contact-email" type="radio" name="contact_method" value="email" checked>
             Email
           </label>
-          <label for="contact-phone">
+          <label for="contact-phone" class="radio-row">
             <input id="contact-phone" type="radio" name="contact_method" value="phone">
             Phone
           </label>
@@ -65,4 +68,4 @@
     <p>&copy; 2026 Dorio, Raphael</p>
   </footer>
 </body>
-</html> 
+</html>
